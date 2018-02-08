@@ -1,7 +1,7 @@
 ## Table of Contents
 
 * [1. Define a graphical editor](#1-define-a-graphical-editor)
-* [2. Debug with to the graphical editor](#2-debug-with-the-graphical-editor)
+* [2. Debug with the Model Animator](#2-debug-with-the-model-animator)
 
 ### 1. Define a graphical editor
 
