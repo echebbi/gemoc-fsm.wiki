@@ -15,7 +15,7 @@ A new `<melange-project-name>.debug.design` project should be created. Here, it 
 
 This project contains a file `description/<language-name>.odesign` that can be edited to configure the graphical editor. See [Sirius Guide](https://wiki.eclipse.org/Sirius/Tutorials/StarterTutorial) for further details. A [GEMOC tutorial](http://gemoc.org/gemoc-studio/publish/tutorial_markedgraph/html/ch06.html) also shows how to set up an animation. 
 
-### 8. Debug with the graphical editor
+### 2. Debug with the Model Animator
 
 #### Create the representation
 
