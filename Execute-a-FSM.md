@@ -1,7 +1,7 @@
 ## Table of Contents
 
 * [1. Instantiate a new model](#1-instantiate-a-new-model)
-* [2. Executethe model](#2-execute-the-model)
+* [2. Execute the model](#2-execute-the-model)
 * [3. Execute the model with the Model Animator](#3-execute-the-model-with-the-model-animator)
 
 ### 1. Instantiate a new model
